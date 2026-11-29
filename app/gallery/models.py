@@ -48,4 +48,4 @@ class GalleryItem(models.Model):
         return self.title
 
     class Meta(object):
-        ordering = ['my_order']
+        ordering = ['-my_order', 'title']
